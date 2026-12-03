@@ -1,4 +1,4 @@
-# Practical 1: 
+# Practical 2: 
 
 ## Aim
 [Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting comments and hyperlinks.]
