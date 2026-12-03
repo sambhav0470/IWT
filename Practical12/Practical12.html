@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+
+  <style>
+    /* Element selector and inherited styles */
+    body {
+      margin: 0;
+      padding: 30px;
+      font-family: Arial, sans-serif;
+      color: #263247;
+      background-color: #f2f5f9;
+    }
+
+    /* Class selector */
+    .profile {
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 28px;
+      background-color: white;
+      border: 1px solid #dce3ec;
+      border-radius: 10px;
+    }
+
+    /* ID selector */
+    #student-name {
+      margin-top: 0;
+      color: #173b70;
+      font-size: 30px;
+    }
+
+    /* Attribute selector */
+    input[type="email"] {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 10px;
+      border: 1px solid #b9c5d4;
+      border-radius: 5px;
+      font-size: 15px;
+    }
+
+    /* Combined selector */
+    .profile p {
+      line-height: 1.6;
+    }
+
+    /* Specificity: ID selector overrides the element selector */
+    h1 {
+      color: #555;
+    }
+
+    #student-name {
+      color: #173b70;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <main class="profile">
+    <h1 id="student-name">Alex Morgan</h1>
+    <p>Student Profile</p>
+
+    <p><strong>Course:</strong> Computer Science</p>
+    <p><strong>Year:</strong> Second Year</p>
+
+    <label for="email">Email address</label>
+    <input type="email" id="email" value="alex@example.com">
+  </main>
+</body>
+</html>

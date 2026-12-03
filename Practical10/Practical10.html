@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Student Portal</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 16px;
+      color: #222;
+      background-color: #f7f7f7;
+    }
+
+    header, section, footer {
+      background-color: white;
+      padding: 16px;
+      margin-bottom: 16px;
+      border: 1px solid #ddd;
+    }
+
+    header {
+      text-align: center;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 6px 10px;
+      color: #174a7e;
+    }
+
+    a:focus, button:focus, input:focus, textarea:focus {
+      outline: 3px solid #174a7e;
+      outline-offset: 2px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+    }
+
+    input, textarea {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 450px;
+      padding: 8px;
+    }
+
+    button {
+      margin-top: 12px;
+      padding: 8px 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>College Student Portal</h1>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#announcements">Announcements</a>
+      <a href="#services">Student Services</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Welcome, Student</h2>
+      <p>Find important updates and student services in one place.</p>
+      <img src="images.jpg" alt="Students walking across a college campus">
+    </section>
+
+    <section id="announcements">
+      <h2>Announcements</h2>
+      <h3>Course Registration Reminder</h3>
+      <p>Please complete your course registration before the deadline.</p>
+    </section>
+
+    <section id="services">
+      <h2>Student Services</h2>
+      <button type="button">View Courses</button>
+      <button type="button">View Timetable</button>
+    </section>
+
+    <section id="feedback">
+      <h2>Send Feedback</h2>
+      <form>
+        <label for="student-name">Name</label>
+        <input type="text" id="student-name" name="student-name" required>
+
+        <label for="message">Your feedback</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+      </form>
+      <p>Thank you for helping us improve the student portal.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>College Student Portal</p>
+  </footer>
+</body>
+</html>

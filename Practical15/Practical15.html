@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily News Portal</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #263247;
+      background-color: #f4f6f9;
+    }
+
+    header {
+      padding: 2vh 4vw;
+      background-color: #173b70;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0 0 1vh;
+      font-size: 2rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    main {
+      width: 90%;
+      max-width: 1100px;
+      margin: 3vh auto;
+    }
+
+    .news-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .news-card {
+      flex: 1 1 280px;
+      padding: 1.25rem;
+      background-color: white;
+      border: 1px solid #d8dee8;
+      border-radius: 8px;
+    }
+
+    .news-card h2 {
+      color: #173b70;
+      font-size: 1.25rem;
+    }
+
+    .category {
+      color: #52647b;
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    footer {
+      padding: 2vh 4vw;
+      text-align: center;
+      background-color: #e8eef7;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 2vh 5vw;
+      }
+
+      main {
+        width: 92%;
+      }
+
+      .news-card {
+        flex-basis: 240px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        font-size: 0.95rem;
+      }
+
+      header h1 {
+        font-size: 1.6rem;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 0.6rem;
+      }
+
+      main {
+        width: 94%;
+        margin: 2vh auto;
+      }
+
+      .news-list {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Daily News Portal</h1>
+    <p>Your source for the latest news and updates</p>
+    <nav aria-label="Main navigation">
+      <a href="#top-stories">Top Stories</a>
+      <a href="#world">World</a>
+      <a href="#local">Local</a>
+      <a href="#technology">Technology</a>
+      <a href="#sports">Sports</a>
+      <a href="#culture">Culture</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top-stories">
+      <h2>Top Stories</h2>
+      <div class="news-list">
+        <article class="news-card">
+          <p class="category">WORLD NEWS</p>
+          <h2>Global Leaders Meet for Climate Summit</h2>
+          <p>Leaders from several countries have gathered to discuss climate action and sustainable development.</p>
+          <p>The discussions focus on clean energy, protecting forests, and supporting communities affected by extreme weather.</p>
+        </article>
+
+        <article class="news-card">
+          <p class="category">LOCAL NEWS</p>
+          <h2>City Announces New Public Park</h2>
+          <p>A new public park is planned for the city, with walking paths, open spaces, and play areas.</p>
+          <p>Local residents will be invited to share ideas about the park’s design and facilities.</p>
+        </article>
+
+        <article class="news-card">
+          <p class="category">TECHNOLOGY</p>
+          <h2>Students Build a Solar-Powered Robot</h2>
+          <p>A student team has designed a small robot that uses solar energy to complete simple tasks.</p>
+          <p>The project encourages students to explore engineering, programming, and renewable energy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="world">
+      <h2>World</h2>
+      <div class="news-list">
+        <article class="news-card">
+          <h2>Communities Prepare for Monsoon Season</h2>
+          <p>Community groups are preparing supplies and sharing safety information ahead of the rainy season.</p>
+        </article>
+
+        <article class="news-card">
+          <h2>International Book Fair Opens</h2>
+          <p>Readers and authors are gathering for a week of book launches, talks, and cultural events.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="local">
+      <h2>Local News</h2>
+      <div class="news-list">
+        <article class="news-card">
+          <h2>Public Library Extends Its Opening Hours</h2>
+          <p>The local library will stay open later on weekdays to give students more time to study and borrow books.</p>
+        </article>
+
+        <article class="news-card">
+          <h2>Community Clean-Up Planned for Saturday</h2>
+          <p>Residents are invited to help clean public spaces and plant flowers in their neighbourhood.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="technology">
+      <h2>Technology</h2>
+      <div class="news-list">
+        <article class="news-card">
+          <h2>Schools Introduce Digital Learning Resources</h2>
+          <p>New online resources will give students access to lessons, practice activities, and reading materials.</p>
+        </article>
+
+        <article class="news-card">
+          <h2>Innovation Fair Showcases Student Projects</h2>
+          <p>Students presented projects in robotics, design, and computer science at the annual innovation fair.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="sports">
+      <h2>Sports</h2>
+      <div class="news-list">
+        <article class="news-card">
+          <h2>College Team Wins the Regional Final</h2>
+          <p>The college team celebrated a strong finish after a close match in the regional tournament.</p>
+        </article>
+
+        <article class="news-card">
+          <h2>Registration Opens for the City Marathon</h2>
+          <p>Runners of all experience levels can register for the upcoming city marathon and community run.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="culture">
+      <h2>Culture</h2>
+      <div class="news-list">
+        <article class="news-card">
+          <h2>Student Art Exhibition Opens This Week</h2>
+          <p>The exhibition features paintings, photographs, and creative projects made by local students.</p>
+        </article>
+
+        <article class="news-card">
+          <h2>Music Festival Celebrates Local Talent</h2>
+          <p>Musicians and performers will take the stage for an evening of live music and community celebration.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Daily News Portal | News, stories, and updates</p>
+  </footer>
+</body>
+</html>
