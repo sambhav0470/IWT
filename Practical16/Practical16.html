@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Events</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #263247;
+    }
+
+    h1 {
+      color: #173b70;
+      text-align: center;
+    }
+
+    .event-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      max-width: 1000px;
+      margin: 24px auto;
+    }
+
+    .event {
+      position: relative;
+      flex: 1 1 250px;
+      max-width: 310px;
+      padding: 48px 14px 14px;
+      background-color: white;
+      border: 1px solid #d8dee8;
+      border-radius: 8px;
+    }
+
+    .event::before {
+      content: "★ Upcoming";
+      position: absolute;
+      top: 12px;
+      left: 14px;
+      padding: 5px 8px;
+      color: white;
+      background-color: #245a9c;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    .event h2 {
+      color: #173b70;
+    }
+
+    .event h2::after {
+      content: " •";
+      color: #245a9c;
+    }
+
+    .event img {
+      display: block;
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .event a {
+      display: inline-block;
+      padding: 8px 12px;
+      color: white;
+      background-color: #245a9c;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .event a:hover {
+      background-color: #173b70;
+    }
+
+    .event a:focus {
+      outline: 3px solid #f0b429;
+      outline-offset: 2px;
+    }
+
+    .event:hover {
+      border-color: #245a9c;
+    }
+  </style>
+</head>
+<body>
+  <h1>Campus Events</h1>
+
+  <main class="event-list">
+    <article class="event">
+      <img src="music night.jpg" alt="Students performing live music on stage">
+      <h2>Music Night</h2>
+      <p>Enjoy live performances by student musicians and bands.</p>
+      <a href="#music">View event details</a>
+    </article>
+
+    <article class="event">
+      <img src="science.jpg" alt="Student displaying a science project">
+      <h2>Science Exhibition</h2>
+      <p>Explore creative projects made by students from different departments.</p>
+      <a href="#science">View event details</a>
+    </article>
+
+    <article class="event">
+      <img src="sports.webp" alt="Students taking part in a sports event">
+      <h2>Sports Day</h2>
+      <p>Join the campus community for a day of friendly competition.</p>
+      <a href="#sports">View event details</a>
+    </article>
+  </main>
+</body>
+</html>

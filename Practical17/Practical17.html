@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore the Outdoors</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #24352d;
+      background-color: #edf2eb;
+    }
+
+    header {
+      padding: 55px 20px;
+      text-align: center;
+      color: white;
+      background-color: #315c46;
+      animation: slide-in 0.8s ease-out;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 22px;
+    }
+
+    .destination {
+      flex: 1 1 260px;
+      max-width: 310px;
+      overflow: hidden;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px #24352d1a;
+      transition: transform 0.3s ease;
+    }
+
+    .destination:hover {
+      transform: rotate(1deg) scale(1.03);
+    }
+
+    .destination img {
+      display: block;
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .destination:hover img {
+      transform: scale(1.08);
+    }
+
+    .details {
+      padding: 18px;
+    }
+
+    .details h2 {
+      margin-top: 0;
+      color: #315c46;
+    }
+
+    .details button {
+      padding: 10px 16px;
+      color: white;
+      background-color: #315c46;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .details button:hover {
+      background-color: #203f30;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      padding: 18px;
+      text-align: center;
+      color: white;
+      background-color: #315c46;
+    }
+
+    @keyframes slide-in {
+      from {
+        opacity: 0;
+        transform: translateY(-25px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Explore the Outdoors</h1>
+    <p>Find a peaceful place for your next adventure</p>
+  </header>
+
+  <main>
+    <section class="gallery">
+      <article class="destination">
+        <img src="mountains.jpg" alt="Green mountains beneath a bright sky">
+        <div class="details">
+          <h2>Mountain Trails</h2>
+          <p>Walk scenic trails and enjoy fresh mountain air.</p>
+          <button type="button">Explore Trail</button>
+        </div>
+      </article>
+
+      <article class="destination">
+        <img src="forest.jpg" alt="Sunlight shining through a green forest">
+        <div class="details">
+          <h2>Forest Walks</h2>
+          <p>Take a quiet walk beneath the trees and discover nature.</p>
+          <button type="button">Explore Forest</button>
+        </div>
+      </article>
+
+      <article class="destination">
+        <img src="lake.jpg" alt="Calm lake surrounded by trees">
+        <div class="details">
+          <h2>Lake Views</h2>
+          <p>Relax beside the water and enjoy the peaceful scenery.</p>
+          <button type="button">Explore Lake</button>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <p>Explore nature, one destination at a time.</p>
+  </footer>
+</body>
+</html>
