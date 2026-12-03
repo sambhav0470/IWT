@@ -1,0 +1,41 @@
+Aim: Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+Concept Used: Client — a browser or device that requests information from a server.
+Server — a computer or service that receives requests and sends back responses.
+Client-server architecture — the model in which a client and server communicate over a network.
+HTTP request — a message the client sends to the server to request a webpage or resource.
+HTTP response — the server’s reply, containing a status code, headers, and sometimes content.
+HTTP methods — describe the action requested, such as GET to retrieve data or POST to send data.
+Status codes — indicate the result of a request, such as 200 for success or 404 when a resource is not found.
+Browser Developer Tools — browser tools used to inspect network activity, requests, and responses.
+Theory:
+
+Client-Server Architecture and HTTP
+
+Client-server architecture is a system in which a client requests information or a service, and a server responds to that request. A web browser acts as the client. A web server stores or processes website resources, such as HTML pages, images, and other data.
+When a user opens a webpage, the browser sends an HTTP request to the server. The server processes it and returns an HTTP response. The response may contain the requested webpage or another resource, along with a status code that describes the result.
+
+HTTP Request
+
+An HTTP request is sent from the client to the server. It commonly includes:
+•	Method: The requested action, such as GET to retrieve information or POST to send information.
+•	URL: The address of the requested resource.
+•	Headers: Additional information about the request.
+•	Body: Optional data sent with the request, often with a POST request.
+
+HTTP Response
+
+An HTTP response is sent from the server back to the client. It commonly includes:
+•	Status code: The result of the request. For example, 200 means the request succeeded, while 404 means the resource was not found.
+•	Headers: Information about the response, such as its content type.
+•	Body: The returned content, such as HTML, an image, or other data.
+Observing Requests and Responses
+Browser Developer Tools can be used to observe HTTP communication:
+1.	Open a webpage in a browser.
+2.	Open Developer Tools and select the Network tab.
+3.	Reload the webpage.
+4.	Select a network request to inspect its URL, method, status code, request headers, and response details.
+This practical demonstrates how a browser and server communicate to load webpages and resources.
+
+Output:
+
+Hence, we successfully observed HTTP requests and responses in the browser’s Network tab, including request methods, status codes, headers, and response data.
