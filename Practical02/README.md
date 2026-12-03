@@ -11,4 +11,4 @@ It also uses basic HTML5 tags such as <!DOCTYPE html>, <html>, <head>, and <body
 
 
 ## Source code
-See [Practical01.html](Practical01.html).
+See [Practical02.html](Practical02.html).
